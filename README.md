@@ -203,7 +203,7 @@ docker run -d -p 8787:8787 \
 - outbox 默认 45 分钟 TTL；手机离线超过这个时长，那条结果会被清掉（视为丢失）。
 
 ---
-
+<!-- Trigger Cloudflare deployment -->
 ## 路线图
 
 - **Phase 1（已完成）**：服务端跑完手机发起的回复 + outbox 拉取 + Web Push/轮询。
